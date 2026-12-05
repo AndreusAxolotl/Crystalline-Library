@@ -148,7 +148,7 @@ data:extend{
     name = "hydrogen-fluoride-electrolysis",
     enabled = false,
     subgroup = "vaterite-fluorite",
-    order = "e",
+    order = "e-b",
     icon = "__Crystalline-Library__/graphics/icons/hydrogen-fluoride-electrolysis.png",
     icon_size = 64,
     energy_required = 1,
@@ -168,6 +168,8 @@ data:extend{
     type = "recipe",
     name = "hydrogen-fluoride",
     enabled = false,
+    subgroup = "vaterite-fluorite",
+    order = "e-a",
     icon = "__Crystalline-Library__/graphics/icons/hydrogen-fluoride.png",
     icon_size = 64,
     energy_required = 2,
@@ -314,7 +316,7 @@ data:extend{
         },
         results = {},
         energy_required=0.1,
-        subgroup="fluid",
+        subgroup="crylib-fluid-venting",
         hide_from_signal_gui = false
     },
     {
@@ -329,7 +331,7 @@ data:extend{
         },
         results = {},
         energy_required=0.1,
-        subgroup="fluid",
+        subgroup="crylib-fluid-venting",
         hide_from_signal_gui = false
     },
 }

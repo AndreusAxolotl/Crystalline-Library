@@ -21,7 +21,13 @@ data:extend{
     type = "item-subgroup",
     name = "vaterite-fluorite",
     group = "intermediate-products",
-    order = "q-a-a"
+    order = "q-a-a-b"
+  },
+  {
+    type = "item-subgroup",
+    name = "crylib-fluid-venting",
+    group = "intermediate-products",
+    order = "q-a-a-a"
   },
     {
     type = "item",
