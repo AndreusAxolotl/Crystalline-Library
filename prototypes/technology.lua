@@ -140,6 +140,14 @@ data:extend {
         type = "unlock-recipe",
         recipe = "solid-fuel-from-hydrogen"
       },
+      {
+        type = "unlock-recipe",
+        recipe = "hydrogen-venting"
+      },
+      {
+        type = "unlock-recipe",
+        recipe = "fluorine-venting"
+      },
     },
     prerequisites = fluoritereq,
     research_trigger =

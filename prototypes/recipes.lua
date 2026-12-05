@@ -22,6 +22,18 @@ elseif mods["Muria"] and mods["Paracelsin"] then
     pgalkcat = {"cryogenics", "electrochemistry"}
 end
 
+local function generate_void_icons(fluid_icons)
+    local icons = fluid_icons
+    if not icons then return end
+
+    icons = table.deepcopy(icons)
+    table.insert(icons, 1, {
+        icon = "__core__/graphics/filter-blacklist.png",
+        icon_size = 101,
+    })
+    return icons
+end
+
 data:extend{
     {
     type = "recipe",
@@ -290,4 +302,34 @@ data:extend{
     categories = {"chemistry"},
     auto_recycle = false,
 },
+{
+        type = "recipe",
+        name = "hydrogen-venting",
+        enabled = false,
+        hidden_in_factoriopedia = true,
+        icons = generate_void_icons({{icon = "__Crystalline-Library__/graphics/icons/hydrogen.png", icon_size = 64}}),
+        categories = {"chemistry"},
+        ingredients = {
+            {type = "fluid",name = "hydrogen", amount=54},
+        },
+        results = {},
+        energy_required=0.1,
+        subgroup="fluid",
+        hide_from_signal_gui = false
+    },
+    {
+        type = "recipe",
+        name = "fluorine-venting",
+        enabled = false,
+        hidden_in_factoriopedia = true,
+        icons = generate_void_icons({{icon = "__space-age__/graphics/icons/fluid/fluorine.png", icon_size = 64}}),
+        categories = {"chemistry"},
+        ingredients = {
+            {type = "fluid",name = "fluorine", amount=54},
+        },
+        results = {},
+        energy_required=0.1,
+        subgroup="fluid",
+        hide_from_signal_gui = false
+    },
 }
